@@ -1,0 +1,200 @@
+$color: rgb(56, 193, 56);
+
+.container {
+    h1 {
+        color: $color ;
+    }
+
+}
+
+.nav-item {
+    span {
+        color: $color;
+    }
+
+    .nav-link {
+        color: black !important;
+
+        &:hover {
+            color: $color !important;
+        }
+    }
+}
+
+.btn-success {
+    border-radius: 20px;
+}
+
+.carousel-item img {
+    height: 100vh;
+    filter: brightness(60%);
+}
+
+.about {
+    margin-top: 800px !important;
+    color: black !important;
+
+    img {
+        width: 100% !important;
+        height: 400px !important;
+    }
+}
+
+.counters {
+    h2 {
+        font-size: 3rem;
+        font-weight: bold;
+        color: $color;
+    }
+
+    p {
+        font-size: 1.1rem;
+        color: #555;
+    }
+}
+
+.why-choose {
+    h3 {
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .card {
+        border: 1px solid #f0f0f0;
+        transition: all 0.3s ease;
+
+        &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .icon {
+            font-size: 3rem;
+        }
+
+        h5 {
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+    }
+
+    .product {
+        background-color: $color;
+    }
+}
+
+.features {
+    .feature-box {
+        transition: 0.3s ease;
+
+        &:hover {
+            border-color: $color !important;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .icon {
+            i {
+                font-size: 2rem;
+            }
+        }
+
+        .title {
+            font-weight: 600;
+            color: #444;
+
+            &:hover {
+                color: $color !important;
+            }
+        }
+    }
+}
+
+.course-card {
+    transition: 0.3s ease;
+    border-radius: 10px;
+
+    &:hover {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-img-top {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .badge {
+        font-size: 0.75rem;
+        padding: 5px 10px;
+        border-radius: 20px;
+    }
+
+    .card-footer {
+        font-size: 0.85rem;
+
+        img {
+            object-fit: cover;
+        }
+    }
+}
+
+.trainers {
+  
+
+    .card {
+        transition: 0.3s;
+        border-radius: 10px;
+
+        img {
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .social-icons {
+            a {
+                color: #444 !important;
+                margin: 0 8px;
+                font-size: 1.2rem;
+
+                &:hover {
+                    color:$color !important;
+                }
+            }
+        }
+    }
+
+    .card:hover {
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    }
+}
+.footer {
+  background: #f9f9f9;
+  font-size: 14px;
+
+  a {
+    text-decoration: none;
+    color: #444;
+
+    &:hover {
+      color:$color;
+    }
+  }
+
+  .social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    color: #444;
+    font-size: 18px;
+
+    &:hover {
+      color:$color;
+    }
+  }
+}
+.counter {
+  transition: all 0.3s ease;
+}

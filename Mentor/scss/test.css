@@ -1,0 +1,152 @@
+.container h1 {
+  color: rgb(56, 193, 56);
+}
+
+.nav-item span {
+  color: rgb(56, 193, 56);
+}
+.nav-item .nav-link {
+  color: black !important;
+}
+.nav-item .nav-link:hover {
+  color: rgb(56, 193, 56) !important;
+}
+
+.btn-success {
+  border-radius: 20px;
+}
+
+.carousel-item img {
+  height: 100vh;
+  filter: brightness(60%);
+}
+
+.about {
+  margin-top: 800px !important;
+  color: black !important;
+}
+.about img {
+  width: 100% !important;
+  height: 400px !important;
+}
+
+.counters h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: rgb(56, 193, 56);
+}
+.counters p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.why-choose h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.why-choose .card {
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+.why-choose .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.why-choose .card .icon {
+  font-size: 3rem;
+}
+.why-choose .card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.why-choose .card p {
+  color: #666;
+  font-size: 0.95rem;
+}
+.why-choose .product {
+  background-color: rgb(56, 193, 56);
+}
+
+.features .feature-box {
+  transition: 0.3s ease;
+}
+.features .feature-box:hover {
+  border-color: rgb(56, 193, 56) !important;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+.features .feature-box .icon i {
+  font-size: 2rem;
+}
+.features .feature-box .title {
+  font-weight: 600;
+  color: #444;
+}
+.features .feature-box .title:hover {
+  color: rgb(56, 193, 56) !important;
+}
+
+.course-card {
+  transition: 0.3s ease;
+  border-radius: 10px;
+}
+.course-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.course-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.course-card .badge {
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.course-card .card-footer {
+  font-size: 0.85rem;
+}
+.course-card .card-footer img {
+  object-fit: cover;
+}
+
+.trainers .card {
+  transition: 0.3s;
+  border-radius: 10px;
+}
+.trainers .card img {
+  height: 350px;
+  object-fit: cover;
+}
+.trainers .card .social-icons a {
+  color: #444 !important;
+  margin: 0 8px;
+  font-size: 1.2rem;
+}
+.trainers .card .social-icons a:hover {
+  color: rgb(56, 193, 56) !important;
+}
+.trainers .card:hover {
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+  background: #f9f9f9;
+  font-size: 14px;
+}
+.footer a {
+  text-decoration: none;
+  color: #444;
+}
+.footer a:hover {
+  color: rgb(56, 193, 56);
+}
+.footer .social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #444;
+  font-size: 18px;
+}
+.footer .social-icons a:hover {
+  color: rgb(56, 193, 56);
+}
+
+/*# sourceMappingURL=test.css.map */
